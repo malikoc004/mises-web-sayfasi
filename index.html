@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ludwig von Mises (1881–1973) | Avusturya İktisat Okulu</title>
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond, Playfair Display, EB Garamond & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. TEMA DEĞİŞKENLERİ (KARANLIK & AYDINLIK MOD)
+       ========================================================================== */
+    :root,
+    [data-theme="dark"] {
+      --bg-crimson: #3B0D14;
+      --bg-crimson-dark: #2A080D;
+      --bg-mahogany: #241410;
+      --bg-mahogany-card: #1B0F0C;
+      --bg-parchment: #F4ECDC;
+      --bg-footer: #EDE2CC;
+
+      --nav-bg: linear-gradient(180deg, #2A080D 0%, #3B0D14 100%);
+      --hero-bg:
+        radial-gradient(circle at 20% 30%, rgba(197, 155, 67, 0.12) 0%, transparent 55%),
+        radial-gradient(circle at 85% 50%, rgba(0, 0, 0, 0.45) 0%, transparent 70%),
+        linear-gradient(135deg, #471018 0%, #3B0D14 55%, #2A080D 100%);
+      --about-bg: #241410;
+      --works-bg: linear-gradient(180deg, #1E100D 0%, #241410 100%);
+      --card-bg: linear-gradient(180deg, rgba(36, 20, 16, 0.95) 0%, #1B0F0C 100%);
+      --card-solid: #1B0F0C;
+      --card-hover: #23130F;
+      --achievements-bg: linear-gradient(135deg, rgba(59, 13, 20, 0.65) 0%, #1B0F0C 100%);
+      --quote-bg: rgba(59, 13, 20, 0.35);
+
+      --gold-primary: #C59B43;
+      --gold-light: #E3C376;
+      --gold-muted: rgba(197, 155, 67, 0.35);
+
+      --heading-main: #E3C376;
+      --subtitle-main: #F2DFB6;
+      --text-primary: #F6EFE2;
+      --text-muted: #DFD3BE;
+      --text-dark: #2A1812;
+
+      --timeline-overlay: linear-gradient(rgba(244, 236, 220, 0.82), rgba(244, 236, 220, 0.82));
+      --timeline-card-bg: rgba(255, 251, 242, 0.94);
+      --timeline-text: #2A1812;
+      --timeline-heading: #2A1812;
+      --timeline-sub: #5A3A2E;
+
+      --footer-bg: #EDE2CC;
+      --footer-text: #2A1812;
+      --footer-accent: #3B0D14;
+
+      --panel-bg: rgba(27, 15, 12, 0.94);
+      --panel-text: #F6EFE2;
+      --shadow-heavy: rgba(0, 0, 0, 0.55);
+    }
+
+    [data-theme="light"] {
+      --bg-crimson: #5C1622;
+      --bg-crimson-dark: #471019;
+      --bg-mahogany: #F6EFE2;
+      --bg-mahogany-card: #FFFBF2;
+      --bg-parchment: #EFE4CE;
+      --bg-footer: #E6D7BA;
+
+      --nav-bg: linear-gradient(180deg, #FAF4E8 0%, #F1E6D2 100%);
+      --hero-bg:
+        radial-gradient(circle at 20% 30%, rgba(197, 155, 67, 0.16) 0%, transparent 55%),
+        linear-gradient(135deg, #FBF6EC 0%, #F3E8D3 60%, #EADAC0 100%);
+      --about-bg: #F7F1E5;
+      --works-bg: linear-gradient(180deg, #F1E6D2 0%, #F7F1E5 100%);
+      --card-bg: linear-gradient(180deg, #FFFDF8 0%, #FBF5E8 100%);
+      --card-solid: #FFFDF8;
+      --card-hover: #F9F0DD;
+      --achievements-bg: linear-gradient(135deg, rgba(197, 155, 67, 0.14) 0%, #FFFDF8 100%);
+      --quote-bg: rgba(92, 22, 34, 0.06);
+
+      --gold-primary: #B0832B;
+      --gold-light: #7A1C2A;
+      --gold-muted: rgba(176, 131, 43, 0.35);
+
+      --heading-main: #5C1622;
+      --subtitle-main: #7D5524;
+      --text-primary: #2A1812;
+      --text-muted: #4E342A;
+      --text-dark: #2A1812;
+
+      --timeline-overlay: linear-gradient(rgba(250, 244, 232, 0.86), rgba(250, 244, 232, 0.86));
+      --timeline-card-bg: rgba(255, 253, 248, 0.96);
+      --timeline-text: #2A1812;
+      --timeline-heading: #5C1622;
+      --timeline-sub: #5A3A2E;
+
+      --footer-bg: #E8DAC0;
+      --footer-text: #2A1812;
+      --footer-accent: #5C1622;
+
+      --panel-bg: rgba(255, 252, 245, 0.96);
+      --panel-text: #2A1812;
+      --shadow-heavy: rgba(42, 24, 18, 0.16);
+    }
+
+    :root {
+      --font-display: 'Cinzel', serif;
+      --font-heading: 'Cormorant Garamond', serif;
+      --font-quote: 'Playfair Display', serif;
+      --font-body: 'EB Garamond', serif;
+      --font-ref: 'Lora', serif;
+
+      --container-max: 1200px;
+      --transition: all 0.3s ease;
+    }
+
+    /* ==========================================================================
+       2. TEMEL SIFIRLAMA VE GENEL STİLLER
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-mahogany);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .baroque-divider {
+      height: 4px;
+      background: linear-gradient(90deg, var(--bg-mahogany) 0%, var(--gold-primary) 25%, var(--heading-main) 50%, var(--gold-primary) 75%, var(--bg-mahogany) 100%);
+      border: none;
+      position: relative;
+    }
+
+    .baroque-divider::after {
+      content: "❖";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: var(--bg-mahogany);
+      color: var(--gold-primary);
+      padding: 0 14px;
+      font-size: 1rem;
+      line-height: 1;
+      transition: background-color 0.35s ease;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--heading-main);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+      font-family: var(--font-quote);
+      font-style: italic;
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      color: var(--text-muted);
+    }
+
+    .section-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+      color: var(--gold-primary);
+      font-size: 0.95rem;
+    }
+
+    .section-ornament::before,
+    .section-ornament::after {
+      content: "";
+      width: 75px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+    }
+
+    /* ==========================================================================
+       3. ÜST MENÜ (NAVBAR) & MOBİL HAMBURGER MENÜ
+       ========================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--nav-bg);
+      border-bottom: 2px solid var(--gold-primary);
+      box-shadow: 0 6px 24px var(--shadow-heavy);
+      transition: background 0.35s ease;
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 82px;
+      padding: 0.65rem 1.5rem 0.65rem 0.5rem;
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin-right: auto;
+      transform: translateX(-12px);
+    }
+
+    .brand-logo {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--heading-main);
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.65rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--heading-main);
+      padding: 0.35rem 0;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--gold-primary);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-primary);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--gold-primary);
+      color: var(--heading-main);
+      padding: 0.45rem 0.7rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+
+    /* ==========================================================================
+       3.5 AYDINLIK / KARANLIK MOD KONTROL PANELİ
+       ========================================================================== */
+    .theme-panel {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 1200;
+      background: var(--panel-bg);
+      color: var(--panel-text);
+      border: 1.5px solid var(--gold-primary);
+      border-radius: 8px;
+      padding: 0.65rem 0.85rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 0 0 3px var(--gold-muted);
+      backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      transition: var(--transition);
+    }
+
+    .theme-panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-family: var(--font-display);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      border-bottom: 1px solid var(--gold-muted);
+      padding-bottom: 0.3rem;
+    }
+
+    .theme-switch-group {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 0.42rem 0.75rem;
+      border-radius: 4px;
+      border: 1px solid var(--gold-muted);
+      background: transparent;
+      color: var(--panel-text);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .theme-btn:hover {
+      border-color: var(--gold-primary);
+    }
+
+    .theme-btn.active {
+      background: linear-gradient(180deg, #D6AE58 0%, var(--gold-primary) 100%);
+      color: #241410;
+      border-color: #F3D999;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    /* ==========================================================================
+       4. ANA SAYFA (HERO BÖLÜMÜ)
+       ========================================================================== */
+    .hero {
+      background: var(--hero-bg);
+      padding: 4.5rem 0 5rem;
+      position: relative;
+      transition: background 0.35s ease;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      border-bottom: 1px solid var(--gold-muted);
+      padding-bottom: 0.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--heading-main);
+      margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-quote);
+      font-style: italic;
+      font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+      font-weight: 500;
+      color: var(--subtitle-main);
+      line-height: 1.4;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-text {
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin-bottom: 2rem;
+      text-align: justify;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: linear-gradient(180deg, #D6AE58 0%, var(--gold-primary) 100%);
+      color: #241410;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+      padding: 0.85rem 1.75rem;
+      border-radius: 4px;
+      border: 1px solid #F3D999;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      transition: var(--transition);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .btn-outline-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: var(--heading-main);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+      padding: 0.85rem 1.6rem;
+      border-radius: 4px;
+      border: 1.5px solid var(--gold-primary);
+      transition: var(--transition);
+    }
+
+    .btn-outline-gold:hover {
+      background: rgba(197, 155, 67, 0.16);
+    }
+
+    .hero-portrait-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    .portrait-frame {
+      position: relative;
+      max-width: 410px;
+      width: 100%;
+      border: 2px solid var(--gold-primary);
+      padding: 6px;
+      background: var(--card-solid);
+      box-shadow: 0 18px 45px var(--shadow-heavy), 0 0 25px rgba(197, 155, 67, 0.18);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+
+    /* ==========================================================================
+       5. HAKKINDA BÖLÜMÜ
+       ========================================================================== */
+    .about-section {
+      background-color: var(--about-bg);
+      padding: 5rem 0;
+      transition: background-color 0.35s ease;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .baroque-card {
+      background: var(--card-bg);
+      border: 1px solid var(--gold-primary);
+      padding: 2.25rem;
+      position: relative;
+      box-shadow: inset 0 0 0 4px var(--card-solid), inset 0 0 0 5px var(--gold-muted), 0 12px 30px var(--shadow-heavy);
+      transition: background 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .baroque-card::before,
+    .baroque-card::after {
+      content: "✦";
+      position: absolute;
+      color: var(--gold-primary);
+      font-size: 0.95rem;
+      line-height: 1;
+    }
+
+    .baroque-card::before {
+      top: 10px;
+      left: 12px;
+    }
+
+    .baroque-card::after {
+      bottom: 10px;
+      right: 12px;
+    }
+
+    .card-heading {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--heading-main);
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--gold-muted);
+    }
+
+    .baroque-card p {
+      font-size: 1.1rem;
+      color: var(--text-primary);
+      margin-bottom: 1.1rem;
+    }
+
+    .baroque-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .baroque-quote {
+      margin-top: 1.5rem;
+      padding: 1rem 1.25rem;
+      border-left: 3px solid var(--gold-primary);
+      background: var(--quote-bg);
+      font-family: var(--font-quote);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--heading-main);
+    }
+
+    /* ==========================================================================
+       6. ÇALIŞMALAR BÖLÜMÜ
+       ========================================================================== */
+    .works-section {
+      background: var(--works-bg);
+      padding: 5rem 0;
+      transition: background 0.35s ease;
+    }
+
+    .works-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .works-visual-card {
+      border: 1px solid var(--gold-primary);
+      padding: 10px;
+      background: var(--card-solid);
+      box-shadow: 0 15px 38px var(--shadow-heavy);
+      position: static;
+    }
+
+    .works-visual-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border: 1px solid var(--gold-muted);
+    }
+
+    .works-caption {
+      text-align: center;
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--heading-main);
+      padding: 0.85rem 0.5rem 0.35rem;
+    }
+
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .book-card {
+      background: var(--card-solid);
+      border: 1px solid var(--gold-primary);
+      padding: 1.4rem;
+      transition: var(--transition);
+      box-shadow: 0 8px 20px var(--shadow-heavy);
+    }
+
+    .book-card:hover {
+      border-color: var(--heading-main);
+      transform: translateY(-3px);
+      background: var(--card-hover);
+    }
+
+    .book-year {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #241410;
+      background: var(--gold-primary);
+      padding: 0.15rem 0.6rem;
+      border-radius: 2px;
+      margin-bottom: 0.6rem;
+    }
+
+    .book-title {
+      font-family: var(--font-heading);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--heading-main);
+      line-height: 1.3;
+      margin-bottom: 0.25rem;
+    }
+
+    .book-original {
+      display: block;
+      font-family: var(--font-quote);
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--gold-primary);
+      margin-bottom: 0.65rem;
+    }
+
+    .book-desc {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .achievements-box {
+      background: var(--achievements-bg);
+      border: 1px solid var(--gold-primary);
+      padding: 1.75rem;
+    }
+
+    .achievements-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--heading-main);
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--gold-muted);
+    }
+
+    .achievements-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .achievements-list li {
+      position: relative;
+      padding-left: 1.5rem;
+      font-size: 1.06rem;
+      color: var(--text-primary);
+    }
+
+    .achievements-list li::before {
+      content: "❖";
+      position: absolute;
+      left: 0;
+      top: 0.1rem;
+      color: var(--gold-primary);
+      font-size: 0.9rem;
+    }
+
+    .achievements-list strong {
+      color: var(--heading-main);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       7. ZAMAN ÇİZELGESİ BÖLÜMÜ
+       ========================================================================== */
+    .timeline-section {
+      background-color: var(--bg-parchment);
+      background-image:
+        var(--timeline-overlay),
+        url('zaman-cizelgesi-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      color: var(--timeline-text);
+      padding: 5.5rem 0;
+      border-top: 3px solid var(--gold-primary);
+      border-bottom: 3px solid var(--gold-primary);
+    }
+
+    .timeline-section .section-title {
+      color: var(--timeline-heading);
+    }
+
+    .timeline-section .section-subtitle {
+      color: var(--timeline-sub);
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem 0;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      transform: translateX(-50%);
+      background: linear-gradient(180deg, transparent 0%, var(--gold-primary) 8%, var(--gold-primary) 92%, transparent 100%);
+    }
+
+    .timeline-item {
+      position: relative;
+      width: 50%;
+      padding: 0.75rem 2.5rem;
+    }
+
+    .timeline-item:nth-child(odd) {
+      left: 0;
+      text-align: right;
+    }
+
+    .timeline-item:nth-child(even) {
+      left: 50%;
+      text-align: left;
+    }
+
+    .timeline-item::after {
+      content: "";
+      position: absolute;
+      top: 1.45rem;
+      width: 16px;
+      height: 16px;
+      background-color: #3B0D14;
+      border: 3px solid var(--gold-primary);
+      border-radius: 50%;
+      z-index: 2;
+      box-shadow: 0 0 0 4px rgba(244, 236, 220, 0.9);
+    }
+
+    .timeline-item:nth-child(odd)::after {
+      right: -8px;
+    }
+
+    .timeline-item:nth-child(even)::after {
+      left: -8px;
+    }
+
+    .timeline-content {
+      background: var(--timeline-card-bg);
+      border: 1px solid var(--gold-primary);
+      padding: 1.15rem 1.4rem;
+      border-radius: 4px;
+      box-shadow: 0 6px 18px rgba(42, 24, 18, 0.09);
+      transition: var(--transition);
+    }
+
+    .timeline-content:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(42, 24, 18, 0.15);
+    }
+
+    .timeline-date {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      font-variant-numeric: lining-nums;
+      background-color: #3B0D14;
+      color: #E3C376;
+      border: 1px solid var(--gold-primary);
+      padding: 0.2rem 0.75rem;
+      border-radius: 3px;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-desc {
+      font-family: var(--font-body);
+      font-size: 1.08rem;
+      color: var(--timeline-text);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       8. KAYNAKÇA BÖLÜMÜ (FOOTER)
+       ========================================================================== */
+    .references-footer {
+      background-color: var(--footer-bg);
+      color: var(--footer-text);
+      padding: 4rem 0 2.5rem;
+      border-top: 2px solid var(--gold-primary);
+      transition: background-color 0.35s ease;
+    }
+
+    .references-footer .section-title {
+      color: var(--footer-accent);
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+    }
+
+    .references-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem 3rem;
+      max-width: 1000px;
+      margin: 0 auto 3rem;
+    }
+
+    .ref-item {
+      font-family: var(--font-ref);
+      font-size: 1rem;
+      color: var(--footer-text);
+      padding-left: 1.35rem;
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .ref-item::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--footer-accent);
+      font-size: 1.1rem;
+    }
+
+    .ref-item strong {
+      color: var(--footer-accent);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 1.75rem;
+      border-top: 1px solid rgba(197, 155, 67, 0.5);
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: #5A3A2E;
+    }
+
+    /* ==========================================================================
+       9. MOBİL VE TABLET UYUMLULUĞU
+       ========================================================================== */
+    @media (min-width: 769px) {
+      .nav-container {
+        max-width: 100%;
+        padding-left: 1rem;
+        padding-right: 1.5rem;
+      }
+
+      .brand {
+        transform: none;
+      }
+
+      .nav-right {
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2.5rem;
+      }
+
+      .hero-text {
+        text-align: center;
+        max-width: 680px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .portrait-frame {
+        max-width: 340px;
+      }
+
+      .works-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .works-visual-card {
+        max-width: 560px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-container {
+        padding: 0.65rem 1rem;
+      }
+
+      .brand {
+        transform: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--nav-bg);
+        border-bottom: 2px solid var(--gold-primary);
+        padding: 1.25rem 1.5rem;
+        gap: 0.85rem;
+        box-shadow: 0 12px 24px var(--shadow-heavy);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 0.45rem 0;
+        font-size: 1.2rem;
+      }
+
+      .about-grid,
+      .books-grid,
+      .references-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .baroque-card {
+        padding: 1.65rem;
+      }
+
+      .timeline::before {
+        left: 20px;
+        transform: none;
+      }
+
+      .timeline-item {
+        width: 100%;
+        padding-left: 3.25rem;
+        padding-right: 0.5rem;
+      }
+
+      .timeline-item:nth-child(odd),
+      .timeline-item:nth-child(even) {
+        left: 0;
+        text-align: left;
+      }
+
+      .timeline-item:nth-child(odd)::after,
+      .timeline-item:nth-child(even)::after {
+        left: 12px;
+        right: auto;
+      }
+
+      .theme-panel {
+        right: 0.85rem;
+        bottom: 0.85rem;
+        padding: 0.55rem 0.7rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .brand-logo {
+        width: 44px;
+        height: 44px;
+      }
+
+      .brand-title {
+        font-size: 0.95rem;
+      }
+
+      .brand-sub {
+        font-size: 0.68rem;
+      }
+
+      .hero {
+        padding: 3rem 0 3.5rem;
+      }
+
+      .about-section,
+      .works-section,
+      .timeline-section {
+        padding: 3.75rem 0;
+      }
+
+      .btn-gold,
+      .btn-outline-gold {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       AYDINLIK / KARANLIK MOD KONTROL PANELİ
+       ======================================================================== -->
+  <aside class="theme-panel" aria-label="Görünüm Modu Paneli">
+    <div class="theme-panel-header">
+      <span>Görünüm Modu</span>
+      <span>❖</span>
+    </div>
+    <div class="theme-switch-group" role="group" aria-label="Tema Seçimi">
+      <button type="button" class="theme-btn" id="btnLightMode" data-theme-value="light" aria-pressed="false">
+        ☀ Aydınlık
+      </button>
+      <button type="button" class="theme-btn active" id="btnDarkMode" data-theme-value="dark" aria-pressed="true">
+        ☾ Karanlık
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========================================================================
+       ÜST MENÜ (NAVBAR)
+       ======================================================================== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#ana-sayfa" class="brand">
+        <img src="logo.png" alt="Avusturya Okulu Kartal Sembolü" class="brand-logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <span class="brand-title">AVUSTURYA OKULU</span>
+          <span class="brand-sub">LUDWIG VON MISES</span>
+        </div>
+      </a>
+
+      <div class="nav-right">
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">☰</button>
+
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#ana-sayfa" class="active">Ana Sayfa</a></li>
+            <li><a href="#hakkinda">Hakkında</a></li>
+            <li><a href="#calismalar">Çalışmalar</a></li>
+            <li><a href="#zaman-cizelgesi">Zaman Çizelgesi</a></li>
+            <li><a href="#kaynakca">Kaynakça</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       1. ANA SAYFA (HERO BÖLÜMÜ)
+       ======================================================================== -->
+  <section id="ana-sayfa" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-kicker">Viyana İktisat Geleneği • 1881–1973</span>
+        <h1 class="hero-title">Ludwig von Mises (1881–1973)</h1>
+        <p class="hero-subtitle">Avusturya İktisat Okulu'nun Mimarı, Özgürlüğün ve Rasyonel İktisadın Savunucusu</p>
+        <p class="hero-text">
+          20. yüzyılın en etkili iktisatçılarından ve sosyal filozoflarından biri olan Ludwig von Mises; iki dünya savaşına, totaliter rejimlerin yükselişine ve büyük ekonomik krizlere tanıklık eden çalkantılı bir dönemde yaşamıştır. Bireysel özgürlüğü, özel mülkiyeti ve serbest piyasa mekanizmasını merkeze alan yaklaşımıyla modern iktisat bilimine yön vermiştir. İnsan eylemini (prakseoloji) iktisadi analizin temeline yerleştirerek hem sosyalist ekonomik hesaplama problemini ortaya koymuş hem de Avusturya iş çevrimi teorisini geliştirmiştir.
+        </p>
+        <div class="hero-actions">
+          <a href="#hakkinda" class="btn-gold">Yaşamı ve Eserleri</a>
+          <a href="#zaman-cizelgesi" class="btn-outline-gold">Zaman Çizelgesi</a>
+        </div>
+      </div>
+
+      <div class="hero-portrait-wrap">
+        <div class="portrait-frame">
+          <img src="mises-portre.jpg" alt="Ludwig von Mises Viyana Barok Portresi">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="baroque-divider">
+
+  <!-- ========================================================================
+       2. HAKKINDA BÖLÜMÜ
+       ======================================================================== -->
+  <section id="hakkinda" class="about-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Hakkında</h2>
+        <p class="section-subtitle">Yaşamı ve Yetiştiği Dönem</p>
+        <div class="section-ornament">❖</div>
+      </div>
+
+      <div class="about-grid">
+        <article class="baroque-card">
+          <h3 class="card-heading">Avusturya-Macaristan İmparatorluğu'ndan Küresel Düşünce Tarihine</h3>
+          <p>
+            Ludwig Heinrich Edler von Mises, 29 Eylül 1881 tarihinde Avusturya-Macaristan İmparatorluğu sınırları içindeki Lemberg (bugünkü Lviv, Ukrayna) şehrinde dünyaya geldi. Babası Arthur Edler von Mises bir demiryolu mühendisiydi. Entelektüel ve kültürel açıdan son derece canlı olan 19. yüzyıl sonu Viyana'sında büyüyen Mises, 1900 yılında Viyana Üniversitesi'nde hukuk ve iktisat eğitimine başladı.
+          </p>
+          <p>
+            Başlangıçta dönemin hakim akımı olan Alman Tarihçi Okulu'nun etkisinde olsa da, 1903 yılında Carl Menger'in <em>İktisadın İlkeleri</em> (<em>Grundsätze der Volkswirtschaftslehre</em>) adlı eserini okumasıyla düşünceleri kökten değişti. Menger'in marjinal fayda ve sübjektif değer teorilerini benimseyen Mises, Eugen von Böhm-Bawerk'in ünlü seminerlerine katılarak Avusturya Okulu geleneğinin en güçlü temsilcisi haline geldi.
+          </p>
+        </article>
+
+        <article class="baroque-card">
+          <h3 class="card-heading">Viyana Özel Seminerleri ve Sürgün Yılları</h3>
+          <p>
+            1906'da doktorasını tamamladıktan sonra Avusturya Ticaret Odası'nda baş iktisatçı olarak görev yaptı ve Viyana Üniversitesi'nde dersler verdi. Viyana'daki ofisinde düzenlediği özel seminerler (<em>Privatseminar</em>), Friedrich Hayek, Fritz Machlup ve Gottfried Haberler gibi geleceğin dev iktisatçılarını bir araya getirdi.
+          </p>
+          <p>
+            Nazilerin Avrupa'daki yükselişi üzerine 1934'te Cenevre'ye, 1940'ta ise Amerika Birleşik Devletleri'ne göç etti. 1945'ten 1969'a kadar New York Üniversitesi'nde (NYU) misafir profesör olarak ders vererek Amerikan liberteryen ve serbest piyasa düşüncesinin temellerini attı. 10 Ekim 1973'te New York'ta hayatını kaybetti.
+          </p>
+          <blockquote class="baroque-quote">
+            “Tarih, fikirlerin mücadelesidir; toplumsal düzeni belirleyen nihai güç insan aklının ürettiği düşüncelerdir.”
+          </blockquote>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="baroque-divider">
+
+  <!-- ========================================================================
+       3. ÇALIŞMALAR BÖLÜMÜ
+       ======================================================================== -->
+  <section id="calismalar" class="works-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Çalışmalar</h2>
+        <p class="section-subtitle">Temel Eserleri ve İktisat Tarihindeki Başarıları</p>
+        <div class="section-ornament">❖</div>
+      </div>
+
+      <div class="works-layout">
+        <div class="works-visual-card">
+          <img src="calismalar.jpg" alt="Ludwig von Mises'in Temel Eserleri Natürmortu">
+          <p class="works-caption">Mises'in Temel Eserleri &amp; İktisat Mirası</p>
+        </div>
+
+        <div>
+          <div class="books-grid">
+            <div class="book-card">
+              <span class="book-year">1912</span>
+              <h3 class="book-title">Para ve Kredi Teorisi</h3>
+              <span class="book-original">The Theory of Money and Credit</span>
+              <p class="book-desc">
+                Marjinal fayda teorisini paranın değerine başarıyla uyguladığı başyapıtıdır. "Regresyon Teoremi"ni geliştirerek paranın satın alma gücünün tarihsel kökenini açıklamış ve Avusturya İş Çevrimi Teorisi'nin temellerini atmıştır.
+              </p>
+            </div>
+
+            <div class="book-card">
+              <span class="book-year">1922</span>
+              <h3 class="book-title">Sosyalizm: İktisadi ve Sosyolojik Bir Analiz</h3>
+              <span class="book-original">Socialism: An Economic and Sociological Analysis</span>
+              <p class="book-desc">
+                1920 tarihli ünlü makalesini genişlettiği bu eserinde, özel mülkiyetin ve serbest piyasa fiyatlarının bulunmadığı bir sosyalist ekonomide sermaye malları için rasyonel ekonomik hesaplamanın imkansız olduğunu kanıtlamıştır.
+              </p>
+            </div>
+
+            <div class="book-card">
+              <span class="book-year">1927</span>
+              <h3 class="book-title">Liberalizm</h3>
+              <span class="book-original">Liberalism</span>
+              <p class="book-desc">
+                Klasik liberalizmin felsefi, iktisadi ve siyasi ilkelerini sistematik bir biçimde savunduğu eseridir. Özel mülkiyet, barış, serbest ticaret ve sınırlı devlet kavramlarını modern bir çerçeveye oturtmuştur.
+              </p>
+            </div>
+
+            <div class="book-card">
+              <span class="book-year">1949</span>
+              <h3 class="book-title">İnsan Eylemi: Bir İktisat İncelemesi</h3>
+              <span class="book-original">Human Action: A Treatise on Economics</span>
+              <p class="book-desc">
+                Mises'in <em>magnum opus</em>'u kabul edilir. İktisadı, insanın amaçlı davranışlarını inceleyen "prakseoloji"nin bir alt dalı olarak tanımlamış; değer, fiyat, faiz, para ve müdahalecilik konularını tümdengelimci bir yöntemle incelemiştir.
+              </p>
+            </div>
+          </div>
+
+          <div class="achievements-box">
+            <h3 class="achievements-title">İktisat Tarihindeki Başarıları</h3>
+            <ul class="achievements-list">
+              <li>
+                <strong>Ekonomik Hesaplama Probleminin Çözümü:</strong> Merkezi planlamanın kaynak tahsisinde neden sistematik olarak başarısız olacağını piyasa fiyatları ve kar-zarar mekanizması üzerinden mantıksal bir kesinlikle ortaya koymuştur.
+              </li>
+              <li>
+                <strong>Avusturya İş Çevrimi Teorisi:</strong> Ekonomik krizlerin (resesyon ve depresyonların) serbest piyasanın doğasından değil, merkez bankalarının yapay olarak faiz oranlarını düşürmesi ve kredi genişlemesi yaratmasından kaynaklandığını göstermiştir.
+              </li>
+              <li>
+                <strong>Prakseolojik Yöntem:</strong> İktisadi yasaların laboratuvar deneyleriyle değil, "insan eyler" aksiyomundan türetilen mantıksal çıkarımlarla anlaşılabileceğini savunarak metodolojik bireyciliği sistemleştirmiştir.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. ZAMAN ÇİZELGESİ BÖLÜMÜ
+       ======================================================================== -->
+  <section id="zaman-cizelgesi" class="timeline-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Zaman Çizelgesi</h2>
+        <p class="section-subtitle">Hayatından 10 Önemli Tarih</p>
+        <div class="section-ornament">❖</div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">29 Eylül 1881</span>
+            <p class="timeline-desc">Avusturya-Macaristan İmparatorluğu'na bağlı Lemberg (Lviv) şehrinde doğdu.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1903</span>
+            <p class="timeline-desc">Carl Menger'in <em>İktisadın İlkeleri</em> eserini okuyarak Avusturya İktisat Okulu yaklaşımını benimsedi.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1906</span>
+            <p class="timeline-desc">Viyana Üniversitesi'nden hukuk ve iktisat alanında doktora derecesini aldı.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1912</span>
+            <p class="timeline-desc">Para teorisi ile genel değer teorisini birleştiren <em>Para ve Kredi Teorisi</em> kitabını yayımladı.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1920</span>
+            <p class="timeline-desc">Merkezi planlamayı eleştirdiği çığır açıcı makalesi <em>"Sosyalist Toplulukta Ekonomik Hesaplama"</em> yayımlandı.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1922</span>
+            <p class="timeline-desc"><em>Sosyalizm: İktisadi ve Sosyolojik Bir Analiz</em> adlı kapsamlı eserini yayımladı.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1927</span>
+            <p class="timeline-desc">Avusturya İş Çevrimi Araştırmaları Enstitüsü'nü (<em>Österreichisches Institut für Konjunkturforschung</em>) kurdu ve başına Friedrich Hayek'i getirdi.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1934</span>
+            <p class="timeline-desc">Nazilerin Avrupa'daki baskısından kaçarak İsviçre'ye yerleşti ve Cenevre Uluslararası Çalışmalar Enstitüsü'nde ders vermeye başladı.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1940</span>
+            <p class="timeline-desc">II. Dünya Savaşı'nın ortasında Amerika Birleşik Devletleri'ne göç etti ve New York'a yerleşti.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <span class="timeline-date">1949</span>
+            <p class="timeline-desc">Başyapıtı olan <em>İnsan Eylemi: Bir İktisat İncelemesi</em> (<em>Human Action</em>) eserini yayımladı (10 Ekim 1973'te New York'ta vefat etti).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. KAYNAKÇA BÖLÜMÜ (FOOTER)
+       ======================================================================== -->
+  <footer id="kaynakca" class="references-footer">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Kaynakça</h2>
+        <div class="section-ornament">❖</div>
+      </div>
+
+      <div class="references-grid">
+        <div class="ref-item">
+          <strong>Mises Institute (mises.org):</strong> <em>Biography of Ludwig von Mises (1881–1973)</em> ve <em>Mises Bibliography</em> açık erişim arşivleri.
+        </div>
+        <div class="ref-item">
+          <strong>The Library of Economics and Liberty (econlib.org):</strong> <em>Ludwig von Mises (1881–1973) - The Concise Encyclopedia of Economics</em> biyografik ve teorik incelemesi.
+        </div>
+        <div class="ref-item">
+          <strong>Hülsmann, Jörg Guido (2007):</strong> <em>Mises: The Last Knight of Liberalism</em>, Ludwig von Mises Institute (Açık erişim dijital baskı).
+        </div>
+        <div class="ref-item">
+          <strong>Mises, Ludwig von (1949):</strong> <em>Human Action: A Treatise on Economics</em>, Yale University Press (Açık erişim Scholar's Edition).
+        </div>
+        <div class="ref-item">
+          <strong>Encyclopædia Britannica:</strong> <em>Ludwig von Mises | Austrian Economist &amp; Classical Liberal Philosopher</em> maddesi.
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © Avusturya İktisat Okulu Arşivi — Ludwig von Mises (1881–1973)
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       ETKİLEŞİM: MOBİL MENÜ, AKTİF BAĞLANTI VE AYDINLIK/KARANLIK TEMA PANELİ
+       ======================================================================== -->
+  <script>
+    const htmlEl = document.documentElement;
+    const btnLight = document.getElementById('btnLightMode');
+    const btnDark = document.getElementById('btnDarkMode');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const links = navLinks.querySelectorAll('a');
+    const sections = document.querySelectorAll('section[id], footer[id]');
+
+    function applyTheme(theme) {
+      htmlEl.setAttribute('data-theme', theme);
+      localStorage.setItem('mises-theme', theme);
+
+      const isLight = theme === 'light';
+      btnLight.classList.toggle('active', isLight);
+      btnLight.setAttribute('aria-pressed', isLight);
+
+      btnDark.classList.toggle('active', !isLight);
+      btnDark.setAttribute('aria-pressed', !isLight);
+    }
+
+    const savedTheme = localStorage.getItem('mises-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      applyTheme(savedTheme);
+    }
+
+    btnLight.addEventListener('click', () => applyTheme('light'));
+    btnDark.addEventListener('click', () => applyTheme('dark'));
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+      menuToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    links.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 130;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      links.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
